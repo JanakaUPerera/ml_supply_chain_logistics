@@ -1,0 +1,30 @@
+{
+  "capacity": {
+    "PLANT15": 11,
+    "PLANT17": 8,
+    "PLANT18": 111,
+    "PLANT05": 385,
+    "PLANT02": 138,
+    "PLANT01": 1070,
+    "PLANT06": 49,
+    "PLANT10": 118,
+    "PLANT07": 265,
+    "PLANT14": 549,
+    "PLANT16": 457,
+    "PLANT12": 209,
+    "PLANT11": 332,
+    "PLANT09": 11,
+    "PLANT03": 1013,
+    "PLANT13": 490,
+    "PLANT19": 7,
+    "PLANT08": 14,
+    "PLANT04": 554
+  },
+  "fixed_load_per_plant": {
+    "PLANT03": 6868,
+    "PLANT12": 274,
+    "PLANT16": 173,
+    "PLANT13": 71,
+    "PLANT08": 1
+  }
+}

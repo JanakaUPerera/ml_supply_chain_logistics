@@ -1,0 +1,9 @@
+{
+  "total_freight_cost": 71762.87928476463,
+  "total_handling_cost": 15633221.914766349,
+  "total_cost": 15704984.794051113,
+  "fallback_rate_pct": 14.867064568638092,
+  "n_orders": 9215,
+  "n_flexible_orders": 1828,
+  "n_fixed_orders": 7387
+}
