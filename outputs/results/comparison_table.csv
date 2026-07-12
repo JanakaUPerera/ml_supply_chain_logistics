@@ -1,0 +1,4 @@
+method,full_network_cost,capacity_violation,solve_time_seconds,cost_improvement_pct,violation_improvement_pct
+Historical (actual routing),15704984.794051113,7708,,0.0,0.0
+GA (greedy construction; GA refinement found no further improvement),15526538.148083868,6771,0.003,1.1362420805070685,12.156201349247535
+"MIP (PuLP/CBC, exact optimum)",15526331.944145769,6771,0.157,1.1375550645105723,12.156201349247535
