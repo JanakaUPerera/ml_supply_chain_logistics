@@ -1,0 +1,8 @@
+{
+  "method": "MIP (PuLP/CBC)",
+  "status": "Optimal",
+  "cost": 1096119.9014606872,
+  "violation": 6771,
+  "objective": 34951119.901460685,
+  "penalty_weight": 5000
+}

@@ -1,0 +1,6 @@
+multiplier,n_genes,n_binary_vars,status,seconds
+1,1828,3904,Optimal,0.189
+2,3656,7808,Optimal,0.247
+4,7312,15616,Optimal,0.448
+8,14624,31232,Optimal,0.925
+16,29248,62464,Optimal,1.921
