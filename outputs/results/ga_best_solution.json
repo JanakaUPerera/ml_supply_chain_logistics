@@ -1,0 +1,12 @@
+{
+  "method": "greedy_construction",
+  "cost": 1096326.1053987846,
+  "violation": 6771,
+  "fitness": 34951326.10539878,
+  "best_tuned_unseeded_fitness": 35022987.92289378,
+  "best_hyperparameters": {
+    "pop_size": 200,
+    "crossover_prob": 0.6,
+    "mutation_prob": 0.01
+  }
+}
