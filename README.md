@@ -74,13 +74,13 @@ ml_supply_chain_logistics/
 
 ## Task Coverage
 
-| Task | Weight | Status |
-|---|---|---|
-| 1. Problem Definition & Literature Review | 15% | Not started |
-| 2. Data Preparation & Problem Analysis | 10% | Not started |
-| 3. Genetic Algorithm Design & Implementation | 30% | Not started |
-| 4. Mixed-Integer Programming Formulation | 25% | Not started |
-| 5. Comparative Analysis & Critical Reflection | 20% | Not started |
+| Task | Weight |
+|---|---|
+| 1. Problem Definition & Literature Review | 15% |
+| 2. Data Preparation & Problem Analysis | 10% |
+| 3. Genetic Algorithm Design & Implementation | 30% |
+| 4. Mixed-Integer Programming Formulation | 25% |
+| 5. Comparative Analysis & Critical Reflection | 20% |
 
 ---
 
