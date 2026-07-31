@@ -5,8 +5,6 @@
 **Academic context:** NIB 7072 Machine Learning — MSc Data Science, Coventry University / NIBM Sri Lanka (2025)
 **Portfolio context:** Designed as a Data Engineer portfolio project demonstrating combinatorial optimization, operations-research modelling, and rigorous experimental comparison of a metaheuristic against an exact solver.
 
-**Status:** Planning complete — implementation not yet started. See `WORK_PLAN.md` (local) for the phase breakdown and `STUDY_GUIDE.md` for finished-phase write-ups as they land.
-
 ---
 
 ## Problem Statement
